@@ -1,0 +1,168 @@
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.app-header h1 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.nav-btn {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #ccc;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-btn-active {
+  background: #333;
+  color: #fff;
+}
+
+.search-input,
+.add-listing-form select {
+  padding: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.add-listing-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.listing-columns {
+  display: flex;
+  gap: 2rem;
+}
+
+.listing-columns > div {
+  flex: 1;
+}
+
+.card-chip {
+  display: inline-flex;
+  flex-direction: column;
+  border: 1px solid #ccc;
+  padding: 0.25rem 0.5rem;
+  margin-right: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.card-chip-meta {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.card-chip-img {
+  height: 40px;
+  width: auto;
+  align-self: center;
+}
+
+.select-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem 0;
+}
+
+.select-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.browse-list {
+  list-style: none;
+  padding: 0;
+}
+
+.browse-item {
+  border: 1px solid #eee;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.browse-row {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.browse-label {
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.trader-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-right: 0.75rem;
+  padding: 0.2rem 0.4rem;
+  border: 1px solid #ddd;
+}
+
+.trader-chip-muted {
+  color: #888;
+  border-style: dashed;
+}
+
+.empty-note {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  color: #111;
+  padding: 1.5rem;
+  max-width: 480px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.proposal-item {
+  border-bottom: 1px solid #eee;
+  padding: 0.5rem 0;
+}
+
+.proposal-status {
+  font-size: 0.85rem;
+  color: #666;
+}
